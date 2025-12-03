@@ -1,7 +1,9 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="Marcador.MainPage">
+             x:Class="Marcador.MainPage"
+             BackgroundColor="White">
+
 
     <ScrollView>
         <VerticalStackLayout
@@ -29,11 +31,11 @@
                    HorizontalOptions="Center"
                    VerticalOptions="Center"
                    FontAttributes="Bold"
-                   FontSize="26"
-                   TextColor="White"/>
+                   FontSize="50"
+                   TextColor="#2C3E50"/>
 
                 <Label Text="VS"
-                   Grid.Row="0" Grid.Column="1"
+                   Grid.Row="1" Grid.Column="1"
                    HorizontalOptions="Center"
                    VerticalOptions="Center"
                    FontAttributes="Bold"
@@ -46,30 +48,46 @@
                    HorizontalOptions="Center"
                    VerticalOptions="Center"
                    FontAttributes="Bold"
-                   FontSize="26"
-                   TextColor="White"/>
+                   FontSize="50"
+                   TextColor="#2C3E50"/>
 
-                <Entry x:Name="NombreEquipo1"
-                   Placeholder="Equipo 1"
-                   Grid.Row="1" Grid.Column="0"
-                   FontSize="18"
-                   TextColor="#2C3E50"
-                   BackgroundColor="#ECF0F1"
-                   HorizontalOptions="Fill"/>
+                <Border 
+                    Grid.Row="1" Grid.Column="0"
+                    Stroke="Gray"
+                    StrokeThickness="1"
+                    BackgroundColor="#ECF0F1"
+                    Padding="5"
+                    StrokeShape="RoundRectangle 10">
+                    <Entry x:Name="NombreEquipo1"
+                        Placeholder="Equipo 1"
+                        FontSize="18"
+                        TextColor="#2C3E50"
+                        HorizontalOptions="Fill"
+                        HorizontalTextAlignment="Center"
+                        VerticalOptions="Center"/>
+                </Border>   
 
-                <Entry x:Name="NombreEquipo2"
-                   Placeholder="Equipo 2"
-                   Grid.Row="1" Grid.Column="2"
-                   FontSize="18"
-                   TextColor="#2C3E50"
-                   BackgroundColor="#ECF0F1"
-                   HorizontalOptions="Fill"/>
-
+                <Border 
+                    Grid.Row="1" Grid.Column="2"
+                    Stroke="Gray"
+                    StrokeThickness="1"
+                    BackgroundColor="#ECF0F1"
+                    Padding="5"
+                    StrokeShape="RoundRectangle 10">
+                    <Entry x:Name="NombreEquipo2"
+                       Placeholder="Equipo 2"
+                       FontSize="18"
+                       TextColor="#2C3E50"
+                       HorizontalOptions="Fill"
+                       HorizontalTextAlignment="Center"
+                       VerticalOptions="Center"/>
+                </Border>
+                
                 <Button Text="+"
                     Grid.Row="2" Grid.Column="0"
                     Clicked="PuntoEq1Clicked"
-                    BackgroundColor="#27AE60"
-                    TextColor="White"
+                    BackgroundColor="#F0F0F0"
+                    TextColor="Black"
                     FontSize="22"
                     CornerRadius="30"
                     WidthRequest="70"
@@ -80,8 +98,8 @@
                 <Button Text="+"
                     Grid.Row="2" Grid.Column="2"
                     Clicked="PuntoEq2Clicked"
-                    BackgroundColor="#27AE60"
-                    TextColor="White"
+                    BackgroundColor="#F0F0F0"
+                    TextColor="Black"
                     FontSize="22"
                     CornerRadius="30"
                     WidthRequest="70"

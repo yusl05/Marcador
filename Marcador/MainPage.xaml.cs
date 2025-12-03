@@ -17,7 +17,8 @@
             {
                 equipo1++;
                 lblPuntosEq1.Text = equipo1.ToString();
-
+                NombreEquipo1.Unfocus();
+                NombreEquipo2.Unfocus();
             }
             catch (Exception ex)
             {
@@ -31,7 +32,8 @@
             {
                 equipo2++;
                 lblPuntosEq2.Text = equipo2.ToString();
-
+                NombreEquipo1.Unfocus();
+                NombreEquipo2.Unfocus();
             }
             catch (Exception ex)
             {
@@ -47,6 +49,8 @@
                 {
                     equipo1--;
                     lblPuntosEq1.Text = equipo1.ToString();
+                    NombreEquipo1.Unfocus();
+                    NombreEquipo2.Unfocus();
                 }
             }
             catch (Exception ex)
@@ -63,6 +67,8 @@
                 {
                     equipo2--;
                     lblPuntosEq2.Text = equipo2.ToString();
+                    NombreEquipo1.Unfocus();
+                    NombreEquipo2.Unfocus();
                 }
             }
             catch (Exception ex)
@@ -81,6 +87,7 @@
                 lblPuntosEq2.Text = equipo2.ToString();
                 NombreEquipo1.Text = "";
                 NombreEquipo2.Text = "";
+                
             }
             catch (Exception ex)
             {
@@ -92,7 +99,6 @@
         {
             try
             {
-
                 string nEquipo1 = string.IsNullOrWhiteSpace(NombreEquipo1.Text) ? "Equipo 1" : NombreEquipo1.Text;
                 string nEquipo2 = string.IsNullOrWhiteSpace(NombreEquipo2.Text) ? "Equipo 2" : NombreEquipo2.Text;
 
@@ -106,10 +112,10 @@
                     mensaje = $"🤝 Empate entre {nEquipo1} y {nEquipo2} con {equipo1} puntos.";
 
                 await Application.Current.MainPage.DisplayAlert("Resultado final", mensaje, "OK");
-
             }
             catch (Exception ex)
             {
+
             }
         }
 
