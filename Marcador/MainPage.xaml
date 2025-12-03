@@ -1,0 +1,146 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Marcador.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+        Padding="20"
+        Spacing="30">
+
+            <!-- Título -->
+            <Label
+            Text="Marcador de equipos"
+            FontSize="28"
+            FontAttributes="Bold"
+            TextColor="#2C3E50"
+            HorizontalOptions="Center"
+            SemanticProperties.HeadingLevel="Level1" />
+
+            <Grid ColumnDefinitions="*,Auto,*"
+              RowDefinitions="Auto,Auto,Auto,Auto,Auto"
+              Padding="15"
+              ColumnSpacing="15"
+              RowSpacing="20">
+
+                <Label Text="0"
+                   x:Name="lblPuntosEq1"
+                   Grid.Row="0" Grid.Column="0"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"
+                   FontAttributes="Bold"
+                   FontSize="26"
+                   TextColor="White"/>
+
+                <Label Text="VS"
+                   Grid.Row="0" Grid.Column="1"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"
+                   FontAttributes="Bold"
+                   FontSize="22"
+                   TextColor="#34495E"/>
+
+                <Label Text="0"
+                   x:Name="lblPuntosEq2"
+                   Grid.Row="0" Grid.Column="2"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"
+                   FontAttributes="Bold"
+                   FontSize="26"
+                   TextColor="White"/>
+
+                <Entry x:Name="NombreEquipo1"
+                   Placeholder="Equipo 1"
+                   Grid.Row="1" Grid.Column="0"
+                   FontSize="18"
+                   TextColor="#2C3E50"
+                   BackgroundColor="#ECF0F1"
+                   HorizontalOptions="Fill"/>
+
+                <Entry x:Name="NombreEquipo2"
+                   Placeholder="Equipo 2"
+                   Grid.Row="1" Grid.Column="2"
+                   FontSize="18"
+                   TextColor="#2C3E50"
+                   BackgroundColor="#ECF0F1"
+                   HorizontalOptions="Fill"/>
+
+                <Button Text="+"
+                    Grid.Row="2" Grid.Column="0"
+                    Clicked="PuntoEq1Clicked"
+                    BackgroundColor="#27AE60"
+                    TextColor="White"
+                    FontSize="22"
+                    CornerRadius="30"
+                    WidthRequest="70"
+                    HeightRequest="70"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+
+                <Button Text="+"
+                    Grid.Row="2" Grid.Column="2"
+                    Clicked="PuntoEq2Clicked"
+                    BackgroundColor="#27AE60"
+                    TextColor="White"
+                    FontSize="22"
+                    CornerRadius="30"
+                    WidthRequest="70"
+                    HeightRequest="70"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"/>
+
+                <Button Text="-"
+                    Grid.Row="3" Grid.Column="0"
+                    Clicked="PuntoMenosEq1Clicked"
+                    BackgroundColor="#E74C3C"
+                    TextColor="White"
+                    FontSize="22"
+                    CornerRadius="30"
+                    WidthRequest="70"
+                    HeightRequest="70"
+                    HorizontalOptions="Center"
+                    VerticalOptions="End"/>
+
+                <Button Text="-"
+                    Grid.Row="3" Grid.Column="2"
+                    Clicked="PuntoMenosEq2Clicked"
+                    BackgroundColor="#E74C3C"
+                    TextColor="White"
+                    FontSize="22"
+                    CornerRadius="30"
+                    WidthRequest="70"
+                    HeightRequest="70"
+                    HorizontalOptions="Center"
+                    VerticalOptions="End"/>
+
+                <Button Text="Reiniciar"
+                    Grid.Row="4" Grid.Column="0"
+                    Clicked="ReiniciarClicked"
+                    BackgroundColor="#34495E"
+                    TextColor="White"
+                    FontSize="20"
+                    CornerRadius="15"
+                    Padding="10,5"
+                    WidthRequest="120"
+                    HeightRequest="50"
+                    HorizontalOptions="Center"
+                    VerticalOptions="End"/>
+
+                <Button Text="Terminar"
+                    Grid.Row="4" Grid.Column="2"
+                    Clicked="TerminarClicked"
+                    BackgroundColor="#C0392B"
+                    TextColor="White"
+                    FontSize="20"
+                    CornerRadius="15"
+                    Padding="10,5"
+                    WidthRequest="120"
+                    HeightRequest="50"
+                    HorizontalOptions="Center"
+                    VerticalOptions="End"/>
+
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
